@@ -1,0 +1,13 @@
+*
+!/.gitignore
+!/monitor.py
+!/requirements.txt
+!/README.md
+!/report.json
+!/dns_top5.png
+!/data/
+!/data/eve.json
+!/data/vulners.json
+!/data/nvd.json
+!/.vscode/
+!/.vscode/tasks.json

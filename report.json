@@ -1,0 +1,100 @@
+{
+  "sources": {
+    "Suricata": "data/eve.json",
+    "Vulners": "API",
+    "NVD": "API"
+  },
+  "thresholds": {
+    "dns_per_60s": 10,
+    "cvss_3_1": 7.0
+  },
+  "summary": {
+    "dns_requests": 85,
+    "ips_checked": 7,
+    "suspicious_ips": 3,
+    "cves_checked": 4,
+    "high_cvss": 2
+  },
+  "dns": [
+    {
+      "ip": "10.0.0.12",
+      "requests": 21,
+      "peak_60s": 18,
+      "peak_end_utc": "2026-12-15T10:01:22.012000+00:00",
+      "suspicious": true,
+      "action": "Имитация блокировки IP"
+    },
+    {
+      "ip": "10.0.0.35",
+      "requests": 17,
+      "peak_60s": 15,
+      "peak_end_utc": "2026-12-15T10:00:54.035000+00:00",
+      "suspicious": true,
+      "action": "Имитация блокировки IP"
+    },
+    {
+      "ip": "10.0.0.27",
+      "requests": 12,
+      "peak_60s": 10,
+      "peak_end_utc": "2026-12-15T10:01:43.027000+00:00",
+      "suspicious": true,
+      "action": "Имитация блокировки IP"
+    },
+    {
+      "ip": "10.0.0.53",
+      "requests": 10,
+      "peak_60s": 8,
+      "peak_end_utc": "2026-12-15T10:00:58.053000+00:00",
+      "suspicious": false
+    },
+    {
+      "ip": "10.0.0.41",
+      "requests": 16,
+      "peak_60s": 6,
+      "peak_end_utc": "2026-12-15T10:00:52.041000+00:00",
+      "suspicious": false
+    },
+    {
+      "ip": "10.0.0.64",
+      "requests": 5,
+      "peak_60s": 3,
+      "peak_end_utc": "2026-12-15T10:00:38.064000+00:00",
+      "suspicious": false
+    },
+    {
+      "ip": "10.0.0.85",
+      "requests": 4,
+      "peak_60s": 2,
+      "peak_end_utc": "2026-12-15T10:00:56.085000+00:00",
+      "suspicious": false
+    }
+  ],
+  "vulnerabilities": [
+    {
+      "id": "CVE-2023-6548",
+      "source": "Vulners",
+      "cvss_3_1": 5.5,
+      "high_cvss": false
+    },
+    {
+      "id": "CVE-2023-6549",
+      "source": "Vulners",
+      "cvss_3_1": 8.2,
+      "high_cvss": true,
+      "action": "Уведомление в консоли"
+    },
+    {
+      "id": "CVE-2023-38545",
+      "source": "NVD",
+      "cvss_3_1": 9.8,
+      "high_cvss": true,
+      "action": "Уведомление в консоли"
+    },
+    {
+      "id": "CVE-2023-38546",
+      "source": "NVD",
+      "cvss_3_1": 3.7,
+      "high_cvss": false
+    }
+  ]
+}
